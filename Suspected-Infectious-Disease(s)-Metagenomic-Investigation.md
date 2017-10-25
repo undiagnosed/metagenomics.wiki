@@ -1,0 +1,23 @@
+# Introduction
+
+There are many people posting on multiple internet forums of persistent symptoms following an exposure to various body fluids. Available clinical tests have not found an explanation. Those affected are contributing metagenomic sequencing data to facilitate a peer-to-peer investigation to attempt and find possible etiologies. If you would like to participate by contributing data, please request a kit for the appropriate sample type from [Aperiomics](http://aperiomics.com/).
+
+# Data
+
+Aperiomics is providing the sequencing services for this investigation. They provide a report of organisms detected with their classifier as well as raw Illumina paired-end sequencing data. The table below captures the data collected to date. The files are hosted on IPFS. If you download data, please pin it to your node to help distribute it. 
+
+| Date  | Contributor | Sample Source | Sequencing Type | Forward Reads | Reverse Reads |
+| ------| ------------|---------------|-----------------|---------------|---------------|
+| 2017-09-21 | undiagnosed | Whole blood | RNA | [R1](test.com) | [R2](test.com) |
+| 2017-09-21 | undiagnosed | Whole blood | DNA | [R1](test.com) | [R2](test.com) |
+| 2017-09-27 | undiagnosed | Whole blood | RNA | [R1](test.com) | [R2](test.com) |
+| 2017-10-12 | zzz | Saliva | RNA | [R1](test.com) | [R2](test.com) |
+
+# Methods
+
+Various methods including metagenomics classifiers, de novo assembly, BLAST, etc. will be used during the course of this investigation. A wiki page will be created to allow contributors to share their methods.
+
+# Contributing
+
+If you would like to contribute to this wiki you can either create a GitHub account and request edit permissions or clone the repository and make a pull request.
+
