@@ -15,7 +15,7 @@ Aperiomics is providing the sequencing services for this investigation. They pro
 
 # Methods
 
-Various methods including metagenomics classifiers, de novo assembly, BLAST, etc. will be used during the course of this investigation. A wiki page will be created to allow contributors to share their methods.
+Various methods including metagenomics classifiers, de novo assembly, BLAST, etc. will be used during the course of this investigation. See the [Methods](https://github.com/undiagnosed/metagenomics/wiki/Methods) page for more information.
 
 # Contributing
 
