@@ -4,14 +4,14 @@ There are many people posting on multiple internet forums of persistent symptoms
 
 # Data
 
-Aperiomics is providing the sequencing services for this investigation. They provide a report of organisms detected with their classifier as well as raw Illumina paired-end sequencing data. The table below captures the data collected to date. The files are hosted on IPFS. If you download data, please pin it to your node to help distribute it. 
+Aperiomics is providing the sequencing services for this investigation. They provide a report of organisms detected with their classifier as well as raw Illumina paired-end sequencing data. The table below captures the data collected to date. 
 
 | Date  | Contributor | Sample Source | Sequencing Type | Forward Reads | Reverse Reads |
 | ------| ------------|---------------|-----------------|---------------|---------------|
-| 2017-09-21 | undiagnosed | Whole blood | RNA | [R1](test.com) | [R2](test.com) |
-| 2017-09-21 | undiagnosed | Whole blood | DNA | [R1](test.com) | [R2](test.com) |
-| 2017-09-27 | undiagnosed | Whole blood | RNA | [R1](test.com) | [R2](test.com) |
-| 2017-10-12 | zzz | Saliva | RNA | [R1](test.com) | [R2](test.com) |
+| 2017-09-21 | undiagnosed | Whole blood | RNA | [R1](http://165.227.187.32/raw_data/09212017_10095101_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/09212017_10095101_R2.fastq.gz) |
+| 2017-09-21 | undiagnosed | Whole blood | DNA | [R1](http://165.227.187.32/raw_data/09212017_10095201_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/09212017_10095201_R2.fastq.gz) |
+| 2017-09-27 | undiagnosed | Whole blood | RNA | [R1](http://165.227.187.32/raw_data/09272017_10095101_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/09272017_10095101_R2.fastq.gz) |
+| 2017-10-12 | zzz | Saliva | RNA | [R1](http://165.227.187.32/raw_data/zzz_20171012_10072402_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/zzz_20171012_10072402_R2.fastq.gz) |
 
 # Methods
 
