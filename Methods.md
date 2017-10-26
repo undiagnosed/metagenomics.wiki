@@ -6,6 +6,10 @@ There are a large number of metagenomic classifiers available. This page documen
 
 Available as a web service at [Taxonomer](http://www.taxonomer.com). 
 
+## Kaiju
+
+Available as a web service at [Kaiju](http://kaiju.binf.ku.dk/server).
+
 ## Aperiomics
 
 Aperiomics uses a derivative of [PathoScope](https://github.com/PathoScope/PathoScope). Their classifier is not publicly available, but reports are generated and delivered to customers.
