@@ -9,3 +9,16 @@ Available as a web service at [Taxonomer](http://www.taxonomer.com).
 ## Aperiomics
 
 Aperiomics uses a derivative of [PathoScope](https://github.com/PathoScope/PathoScope). Their classifier is not publicly available, but reports are generated and delivered to customers.
+
+# BLAST
+
+While BLAST is computationally expensive, it is sensitive and if looking at a limited number of reads, is feasible to use. The following steps are borrowed from the [shiver](https://github.com/ChrisHIV/shiver) HIV sequence reconstruction pipeline and the ungap program which is part of the pipeline is used. You will also need the blast tools installed. The following example demonstrates how to do a nucleotide BLAST of reads against a reference database. In this example, HIV is the target pathogen.
+
+First, download the reference sequences from the database of your choice. In this example, the [Los Alamos 2016 Compendium](https://www.hiv.lanl.gov/content/sequence/NEWALIGN/align.html) reference sequences are used. The sequences should be in a fasta file. The following commands ungap the reference sequences, make a BLAST database, and BLAST reads against the database of reference sequences. In this case, only the forward reads are used.
+
+    python UngapFasta.py HIV1_COM_2016_1-9719_DNA.fasta > ungapped_hiv1_refs.fasta
+    makeblastdb -dbtype nucl -in ungapped_hiv1_refs.fasta -input_type fasta -out hiv_1
+    fastaq to_fasta Reads_1.fastq Reads_1.fasta
+    blastn -query Reads_1.fasta -db hiv_1 -out Reads_1.blast -max_target_seqs 1 -outfmt '10 qacc sacc sseqid evalue pident qstart qend sstart send'
+
+
