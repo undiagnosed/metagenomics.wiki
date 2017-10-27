@@ -13,6 +13,10 @@ Aperiomics is providing the sequencing services for this investigation. They pro
 | 2017-09-27 | undiagnosed | Whole blood | RNA | [R1](http://165.227.187.32/raw_data/09272017_10095101_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/09272017_10095101_R2.fastq.gz) |
 | 2017-10-12 | zzz | Saliva | RNA | [R1](http://165.227.187.32/raw_data/zzz_20171012_10072402_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/zzz_20171012_10072402_R2.fastq.gz) |
 
+# Experiment Design
+
+While unbiased shotgun metagenomic sequencing is hypothesis free, the sampling depth must be sufficient to detect organisms at the expected abundance levels. TODO
+
 # Quality Control 
 
 Tools for analyzing and trimming reads are documented on the [Quality Control](https://github.com/undiagnosed/metagenomics/wiki/Quality-Control) page.
