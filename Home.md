@@ -1,6 +1,6 @@
 # Introduction
 
-There are many people posting on multiple internet forums of persistent symptoms following an exposure to various body fluids. Available clinical tests have not found an explanation. Those affected are contributing metagenomic sequencing data to facilitate a peer-to-peer investigation to attempt and find possible etiologies. If you would like to participate by contributing data, please request a kit for the appropriate sample type from [Aperiomics](http://aperiomics.com/).
+There are many people posting on multiple internet forums with persistent symptoms following an exposure to various body fluids. Available clinical tests have not found an explanation. Those affected are contributing metagenomic sequencing data to facilitate a peer-to-peer investigation to attempt and find possible etiologies. If you would like to participate by contributing data, please request a kit for the appropriate sample type from [Aperiomics](http://aperiomics.com/).
 
 # Data
 
