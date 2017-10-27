@@ -13,6 +13,10 @@ Aperiomics is providing the sequencing services for this investigation. They pro
 | 2017-09-27 | undiagnosed | Whole blood | RNA | [R1](http://165.227.187.32/raw_data/09272017_10095101_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/09272017_10095101_R2.fastq.gz) |
 | 2017-10-12 | zzz | Saliva | RNA | [R1](http://165.227.187.32/raw_data/zzz_20171012_10072402_R1.fastq.gz) | [R2](http://165.227.187.32/raw_data/zzz_20171012_10072402_R2.fastq.gz) |
 
+# Quality Control 
+
+Tools for analyzing and trimming reads are documented on the [Quality Control](https://github.com/undiagnosed/metagenomics/wiki/Quality-Control) page.
+
 # Methods
 
 Various methods including metagenomics classifiers, de novo assembly, BLAST, etc. will be used during the course of this investigation. See the [Methods](https://github.com/undiagnosed/metagenomics/wiki/Methods) page for more information.
