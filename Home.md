@@ -15,7 +15,7 @@ Aperiomics is providing the sequencing services for this investigation. They pro
 
 # Experiment Design
 
-While unbiased shotgun metagenomic sequencing is hypothesis free, the sampling depth must be sufficient to detect organisms at the expected abundance levels. TODO
+While unbiased shotgun metagenomic sequencing is hypothesis free, the sampling depth must be sufficient to detect organisms at the expected abundance levels. See the [Experiment Design](https://github.com/undiagnosed/metagenomics/wiki/Experiment-Design) page for more information.
 
 # Quality Control 
 
