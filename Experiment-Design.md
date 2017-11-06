@@ -8,3 +8,8 @@ You can use the calculator online [here](https://statistics.shinyapps.io/Metagen
 
 Other resources:
 [Basic calculation](http://www.metagenomics.wiki/pdf/definition/sequencing-depth-sample-size/calculator)
+
+# Sample Processing
+
+## RNA Virus Detection
+[Protocol](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482852/pdf/41598_2017_Article_2239.pdf) that facilitates detection of RNA viruses down to a viral load of 10^3 in human plasma samples. Adaptations for ultra-low RNA input as well as ribosomal RNA and DNA digestion are used.
