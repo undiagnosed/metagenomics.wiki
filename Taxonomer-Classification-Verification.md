@@ -21,7 +21,19 @@ In this case, we'll look at retrovirus classifications made by taxonomer. The su
 
 In this case there are only a few reads to look at. There is 1 read for HERV W (not labeled on plot), 1 read for HIV-1, and 5 reads for FeLV.
 
-Navigate to the [NCBI Taxonomy website](https://www.ncbi.nlm.nih.gov/taxonomy). Search for the organism of interest in the taxonomy search bar at the top of the page. 
+Navigate to the [NCBI Taxonomy website](https://www.ncbi.nlm.nih.gov/taxonomy). Search for the organism of interest in the taxonomy search bar at the top of the page. Click on the target organism name, in this case we'll look up Feline Leukemia Virus. You should see the page shown below:
+
+![Taxonomy](https://i.imgur.com/1D3VR8R.png)
+
+Click in the Taxonomy subtree links in the Entrez records table on the right side of the page. This will enter the query "txid11768[Subtree]" in the search bar at the top of the page and give you a listing of results. 
+
+Click the send to link and select file, then from the drop down menu select taxid list as shown below. Click the create file button to download the text file of taxids.
+
+![Taxids](https://i.imgur.com/vfwIrMT.png)
+
+# Download and run python filter program
+
+For this step you will need to have python installed on your computer as well as biopython. Once you have those installed, download the filtering program.
 
 TODO...
 
