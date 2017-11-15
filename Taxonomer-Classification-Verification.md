@@ -28,9 +28,28 @@ In this case there are only a few reads to look at. There is 1 read for HERV W (
 
 # Download and run python filter program
 
-For this step you will need to have python installed on your computer as well as biopython. Once you have those installed, download the filtering program.
+For this step you will need to have python installed on your computer as well as biopython. Once you have those installed, download the filtering program [here](https://github.com/undiagnosed/taxonomer-filter-reads).
 
-TODO...
+Collect the sequencing data files, raw taxonomer output, and taxonomer json. In this case, we'll do hand verification so we'll just display the sequence ids for each classified read. It is also possible to write the reads out to files, but it is time consuming and we'll use grep to pull the sequences out instead. Use a command like the following, replacing the files with the names of your files:
+
+    python taxonomer_filter_reads.py -v 1009501_R1_trimmed_paired.fastq 1009501_R2_trimmed_paired.fastq "09212017_rna_pe_trimmed.full - Retro-transcribing viruses.json" 09212017_rna_pe_trimmed.full.taxonomer
+
+In this case, we get the following output:
+
+    v62805	no rank:Multiple sclerosis associated retrovirus	NS500551:363:HN3KCAFXX:1:11105:20847:15832
+    v11676	species:Human immunodeficiency virus 1	NS500551:363:HN3KCAFXX:1:21109:18149:19490
+    v11632	family:Retroviridae	NS500551:363:HN3KCAFXX:1:21203:15759:17951
+    v11768	species:Feline leukemia virus	NS500551:363:HN3KCAFXX:2:11112:10365:7933
+    v11768	species:Feline leukemia virus	NS500551:363:HN3KCAFXX:2:11211:23661:17530
+    v11772	no rank:Feline sarcoma virus	NS500551:363:HN3KCAFXX:2:21208:14364:9295
+    v327045	subfamily:Orthoretrovirinae	NS500551:363:HN3KCAFXX:4:21411:5720:6765
+    v11775	no rank:Feline sarcoma virus (STRAIN GARDNER-RASHEED)	NS500551:363:HN3KCAFXX:4:21508:24177:5324
+    v11775	no rank:Feline sarcoma virus (STRAIN GARDNER-RASHEED)	NS500551:363:HN3KCAFXX:4:21602:21630:18051
+    Number of target sequences found: 9
+    output files not specified so not writing filtered sequences
+
+
+ 
 
 
 
