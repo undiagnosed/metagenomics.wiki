@@ -4,7 +4,7 @@ There are a large number of metagenomic classifiers available. This page documen
 
 ## Taxonomer
 
-Available as a web service at [Taxonomer](http://www.taxonomer.com). 
+Available as a web service at [Taxonomer](http://www.taxonomer.com). See the [Taxonomer Classification Verification](https://github.com/undiagnosed/metagenomics/wiki/Taxonomer-Classification-Verification) page for more information.
 
 ## Kaiju
 
