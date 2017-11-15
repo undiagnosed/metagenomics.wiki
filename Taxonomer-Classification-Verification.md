@@ -48,8 +48,25 @@ In this case, we get the following output:
     Number of target sequences found: 9
     output files not specified so not writing filtered sequences
 
+# BLASTn sequences to check if classification is correct
 
+We'll use grep to pull out the sequences based on the previously listed sequence ids. Here, we'll use one of the Feline leukemia virus classifications which we expect to be wrong as we are working with a human host.
+
+    cat 10095101_R1_trimmed_paired.fastq | grep -A 4 "NS500551:363:HN3KCAFXX:2:11211:23661:17530"
+    @NS500551:363:HN3KCAFXX:2:11211:23661:17530 1:N:0:ATCGTCTC+GAGACGAT
+    TGTGCAGGTGTGCATGCACATAGGGGGATATCTATTGGGATGCAGAGAGGTGAGAGCAGCTC
+    +
+    EEEEA/EEEEEE/EE/EEAEEE6E//EEEE/66EE6<EEEE6AEEA/E/EEEEE/EEEEEEA
+    @NS500551:363:HN3KCAFXX:2:11211:4697:17530 1:N:0:ATCGTCTC+GAGACGAT
+
+Copy the sequence and go to the [NCBI BLAST website](https://blast.ncbi.nlm.nih.gov/Blast.cgi). Select Nucleotide BLAST. Paste the sequence into the query box and select somewhat similar sequences (blastn), then click the BLAST button as shown below:
+
+![BLAST](https://i.imgur.com/QSNGlqd.png)
  
+Wait for the BLAST to complete, which can take a few minutes depending on the query. Here are the results:
 
+![Results](https://i.imgur.com/uYgxYb5.png)
+
+You can see that this sequence BLASTs to human DNA. The same procedure is followed for the reverse read and again it maps to human DNA. So, we can conclude that that Feline leukemia virus classification is incorrect.
 
 
