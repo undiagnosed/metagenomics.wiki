@@ -14,3 +14,5 @@ sequences (NR_003286.1, NR_003287.1, V00589.1, NR_003285.2, gij251831106:648-160
 # Mapping human reads to subtract from data
 
 TODO
+
+[Removing human reads using bowtie2](http://www.metagenomics.wiki/tools/short-read/remove-host-sequences)
