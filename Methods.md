@@ -14,6 +14,10 @@ Available as a web service at [Kaiju](http://kaiju.binf.ku.dk/server).
 
 Aperiomics uses a derivative of [PathoScope](https://github.com/PathoScope/PathoScope). Their classifier is not publicly available, but reports are generated and delivered to customers.
 
+## Kraken
+
+As far as I know, there is no webservice available to run the kraken classifier. Running the full classifier on a typical desktop computer is not possible as it requires 174 GB of RAM and 500 GB of disk space for the standard database. There is a MiniKraken version that can run on desktops with at least 8 GB RAM and 4 GB disk space [[http://ccb.jhu.edu/software/kraken/MANUAL.html](http://ccb.jhu.edu/software/kraken/MANUAL.html)]. The sensitivity of MiniKraken is considerably lower than the full version, but the specificity is just as good. It can process over 1 million reads per minute so it is fast as well [[https://ccb.jhu.edu/software/kraken](https://ccb.jhu.edu/software/kraken)]. 
+
 # BLAST
 
 While BLAST is computationally expensive, it is sensitive and if looking at a limited number of reads, is feasible to use. The following steps are borrowed from the [shiver](https://github.com/ChrisHIV/shiver) HIV sequence reconstruction pipeline and the ungap program which is part of the pipeline is used. You will also need the blast tools installed. The following example demonstrates how to do a nucleotide BLAST of reads against a reference database. In this example, HIV is the target pathogen.
