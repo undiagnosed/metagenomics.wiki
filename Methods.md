@@ -18,6 +18,10 @@ Aperiomics uses a derivative of [PathoScope](https://github.com/PathoScope/Patho
 
 As far as I know, there is no webservice available to run the kraken classifier. Running the full classifier on a typical desktop computer is not possible as it requires 174 GB of RAM and 500 GB of disk space for the standard database. There is a MiniKraken version that can run on desktops with at least 8 GB RAM and 4 GB disk space [[http://ccb.jhu.edu/software/kraken/MANUAL.html](http://ccb.jhu.edu/software/kraken/MANUAL.html)]. The sensitivity of MiniKraken is considerably lower than the full version, but the specificity is just as good. It can process over 1 million reads per minute so it is fast as well [[https://ccb.jhu.edu/software/kraken](https://ccb.jhu.edu/software/kraken)]. 
 
+Example usage with paired-end data
+
+    kraken --preload --db kraken_db --output kraken_results.txt --classified kraken_classified.fasta --unclassified kraken_unclassified.fasta --paired 10095201_R1.fastq 10095201_R2.fastq
+
 # BLAST
 
 ## Nucleotide
