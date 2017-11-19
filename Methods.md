@@ -25,4 +25,8 @@ First, download the reference sequences from the database of your choice. In thi
     fastaq to_fasta Reads_1.fastq Reads_1.fasta
     blastn -query Reads_1.fasta -db hiv_1 -out Reads_1.blast -max_target_seqs 1 -outfmt '10 qacc sacc sseqid evalue pident qstart qend sstart send'
 
+# HMMsearch and vFAM
 
+Hidden Markov Models for divergent virus detection
+
+TODO
