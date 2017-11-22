@@ -1,6 +1,11 @@
-# Mapping human reads to determine digestion quality
+# Mapping human reads to determine depletion quality
 
-[Plasma RNA virus](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482852/)
+The following procedure is based on the one described in [Efficient and unbiased
+metagenomic recovery of RNA
+virus genomes from human plasma
+samples](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482852/). By using the same procedure, we can compare our plasma sample RNA depletion and library preparation quality to that described in the paper.
+
+First, download the [March 2009 GRCh37 release](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/bigZips/chromFa.tar.gz) of the human genome. Next, download the human rRNA sequences: [NR_003286.1](https://www.ncbi.nlm.nih.gov/nuccore/NR_003286.1), [NR_003287.1](https://www.ncbi.nlm.nih.gov/nuccore/NR_003287.1), 
 
 Mapping of trimmed paired-end FASTQ to one or more virus reference genomes was also performed using BWA
 MEM 0.7.5a. In each case, two independent mappings were performed, using as a reference the viral sequences, sup-
