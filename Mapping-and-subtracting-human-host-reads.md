@@ -13,13 +13,12 @@ Concatenate the human genome fasta files into one file and the rRNA files into o
     cat *.fa > genome.fa
     cat *.fasta > rRNA.fasta
 
-Before mapping, we will trim the reads for quality control. The paper used Trimmomatic-0.30 and trimmed leading and trailing bases with phred scores below 20. Reads shorter than 50 bases were discarded. We'll use Trimmomatic-0.36 as it's the current version and older versions don't seem to be archived. The read lengths in the paper were not specified, but our data is 2x75bp. Limiting to 50bp may be a bit aggressive given the 75bp read length, but we'll use it here. 
+Before mapping, we will trim the reads for quality control. The paper used Trimmomatic-0.30 and trimmed leading and trailing bases with phred scores below 20. Reads shorter than 50 bases were discarded. We'll use Trimmomatic-0.36 as it's the current version and older versions don't seem to be archived. The read lengths in the paper were not specified, but our data is 2x75bp. Limiting to 50bp may be a bit aggressive given the 75bp read length, but we'll use it here. We'll also use the sliding window. The following command is used to trim the raw sequencing data:
 
-Mapping of trimmed paired-end FASTQ to one or more virus reference genomes was also performed using BWA
-MEM 0.7.5a. In each case, two independent mappings were performed, using as a reference the viral sequences, sup-
-plemented firstly by the March 2009 ‘GRCh37’ release of the human genome, and secondly by a set of human rRNA
-sequences (NR_003286.1, NR_003287.1, V00589.1, NR_003285.2, gij251831106:648-1601, and gij251831106:1671-
-3229, as per Malboeuf et al. 38 ).
+    java -jar trimmomatic-0.36.jar PE R1.fastq.gz R2.fastq.gz R1_trimmed_paired.fastq.gz R1_trimmed_unpaired.fastq.gz R2_trimmed_paired.fastq.gz R2_trimmed_unpaired.fastq.gz LEADING:20 TRAILING:20 SLIDINGWINDOW:4:20 MINLEN:50
+
+Now, reads will be mapped first to the GRCh37 reference and then to the rRNA references. We'll use BWA MEM 0.7.5a as was used in the paper. 
+
 
 ![Example](https://i.imgur.com/ga1f3z4.png)
 ![Table](https://i.imgur.com/fJU18eX.png)
