@@ -35,6 +35,32 @@ On a Intel Core i7-3770 CPU @ 3.40GHz × 8 desktop, this takes about 45 minutes.
 
 On a Intel Core i7-3770 CPU @ 3.40GHz × 8 desktop, this takes about 30 minutes using 22982191 2x75bp reads.
 
+Next, convert the sam file to a bam file:
+
+    samtools view -S -b aln-pe.sam > aln-pe.bam
+
+Mapping information can be displayed with the following command:
+
+    samtools flagstat aln-pe.bam
+
+Here are some example results for whole blood RNA sequence data:
+
+    47349447 + 0 in total (QC-passed reads + QC-failed reads)
+    0 + 0 secondary
+    1385065 + 0 supplementary
+    0 + 0 duplicates
+    47234210 + 0 mapped (99.76% : N/A)
+    45964382 + 0 paired in sequencing
+    22982191 + 0 read1
+    22982191 + 0 read2
+    40064488 + 0 properly paired (87.16% : N/A)
+    45843172 + 0 with itself and mate mapped
+    5973 + 0 singletons (0.01% : N/A)
+    250062 + 0 with mate mapped to a different chr
+    135453 + 0 with mate mapped to a different chr (mapQ>=5)
+
+While not directly comparable because whole blood has a much higher concentration of human DNA than plasma, we can see that 99.76% is higher than any of the amounts mapping to GRCh37 in the figures below. In the future, plasma sample data will be used to compare the depletion quality.
+
 ![Example](https://i.imgur.com/ga1f3z4.png)
 ![Table](https://i.imgur.com/fJU18eX.png)
 
