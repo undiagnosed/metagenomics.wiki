@@ -17,8 +17,23 @@ Before mapping, we will trim the reads for quality control. The paper used Trimm
 
     java -jar trimmomatic-0.36.jar PE R1.fastq.gz R2.fastq.gz R1_trimmed_paired.fastq.gz R1_trimmed_unpaired.fastq.gz R2_trimmed_paired.fastq.gz R2_trimmed_unpaired.fastq.gz LEADING:20 TRAILING:20 SLIDINGWINDOW:4:20 MINLEN:50
 
-Now, reads will be mapped first to the GRCh37 reference and then to the rRNA references. We'll use BWA MEM 0.7.5a as was used in the paper. 
+Below is the output on the data being used:
 
+    Input Read Pairs: 30396398 Both Surviving: 22982191 (75.61%) Forward Only Surviving: 3294386 (10.84%) 
+    Reverse Only Surviving: 1760248 (5.79%) Dropped: 2359573 (7.76%)
+    TrimmomaticPE: Completed successfully
+
+
+
+Now, reads will be mapped first to the GRCh37 reference and then to the rRNA references. We'll use BWA MEM 0.7.5a as it was used in the paper. First, create the index with the following command:
+
+    bwa index -a bwtsw genome.fa
+
+On a Intel Core i7-3770 CPU @ 3.40GHz × 8 desktop, this takes about 45 minutes. Next, map the reads with the following command (where -t is the number of threads to use):
+
+    bwa mem -t 4 genome.fa R1_trimmed_paired.fastq.gz R2_trimmed_paired.fastq.gz > aln-pe.sam
+
+On a Intel Core i7-3770 CPU @ 3.40GHz × 8 desktop, this takes about 30 minutes using 22982191 2x75bp reads.
 
 ![Example](https://i.imgur.com/ga1f3z4.png)
 ![Table](https://i.imgur.com/fJU18eX.png)
