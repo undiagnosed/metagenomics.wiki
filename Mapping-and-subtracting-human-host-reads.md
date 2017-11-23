@@ -59,7 +59,23 @@ Here are some example results for whole blood RNA sequence data:
     250062 + 0 with mate mapped to a different chr
     135453 + 0 with mate mapped to a different chr (mapQ>=5)
 
-While not directly comparable because whole blood has a much higher concentration of human DNA than plasma, we can see that 99.76% is higher than any of the amounts mapping to GRCh37 in the figures below. In the future, plasma sample data will be used to compare the depletion quality.
+While not directly comparable because whole blood has a much higher concentration of human DNA than plasma, we can see that 99.76% is higher than any of the amounts mapping to GRCh37 in the figures below. In the future, plasma sample data will be used to compare the depletion quality. Following the same procedure, but for rRNA we get the following output:
+
+    45964393 + 0 in total (QC-passed reads + QC-failed reads)
+    0 + 0 secondary
+    11 + 0 supplementary
+    0 + 0 duplicates
+    39980 + 0 mapped (0.09% : N/A)
+    45964382 + 0 paired in sequencing
+    22982191 + 0 read1
+    22982191 + 0 read2
+    38124 + 0 properly paired (0.08% : N/A)
+    38208 + 0 with itself and mate mapped
+    1761 + 0 singletons (0.00% : N/A)
+    0 + 0 with mate mapped to a different chr
+    0 + 0 with mate mapped to a different chr (mapQ>=5)
+
+This indicates either a highly effective depletion as it is in line with the lowest amounts in the figures below or a poor RNA library which could be possibly due to the RNA integrity and low input of the sample.
 
 ![Example](https://i.imgur.com/ga1f3z4.png)
 ![Table](https://i.imgur.com/fJU18eX.png)
