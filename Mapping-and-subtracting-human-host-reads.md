@@ -82,6 +82,16 @@ This indicates either a highly effective depletion as it is in line with the low
 
 # Mapping human reads to subtract from data
 
-TODO
+There are many different alignment programs including BWA MEM and Bowtie2. In the previous section, reads were aligned with BWA MEM and a sam, then bam file was produced. The same thing can be done with bowtie2 and other alignment programs. An example procedure using bowtie2 is available [here](http://www.metagenomics.wiki/tools/short-read/remove-host-sequences). We'll use the mapped human reads from the previous section to pull out all of the unmapped reads which can then be used for pathogen detection. First, we will get the unmapped paired-end reads where both ends are unmapped and put them in a new bam file:
 
-[Removing human reads using bowtie2](http://www.metagenomics.wiki/tools/short-read/remove-host-sequences)
+    samtools view -b -f 12 -F 256 aln-pe.bam > aln-pe-unmapped.bam
+
+Next, the reads are sorted so that they can be pulled out into fastq files with bedtools:
+
+    samtools sort -n aln-pe-unmapped.bam > aln-pe-unmapped-sorted.bam
+
+Now, the reads are pulled into forward and reverse read fastq files:
+
+    bedtools bamtofastq -i aln-pe-unmapped-sorted.bam -fq host_subtracted_1.fastq -fq2 host_subtracted_2.fastq
+
+From here the reads can be analyzed with whatever tools you would like to use.
