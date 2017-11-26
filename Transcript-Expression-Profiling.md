@@ -12,4 +12,12 @@ Download [Salmon](https://github.com/COMBINE-lab/salmon/releases)
 
 Download [human RNA protein coding transcriptome](ftp://ftp.ensembl.org/pub/release-67/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh37.67.cdna.all.fa.gz)
 
+Create salmon index file with default parameters:
+
+    salmon index -t Homo_sapiens.GRCh37.67.cdna.all.fa.gz -i GRCh37_transcriptome_index
+
+Run salmon (using 4 threads in this example):
+
+    salmon quant -i GRCh37_transcriptome_index -l A -1 R1_trimmed_paired.fastq.gz -2 R2_trimmed_paired.fastq.gz -p 4 -o salmon_out
+
 TODO
