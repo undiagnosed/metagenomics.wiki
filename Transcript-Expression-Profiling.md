@@ -6,4 +6,10 @@ Here are a couple examples of joint analyses for pathogens and mRNA expression p
 
 [Integrating microbial and host transcriptomics to characterize asthma-associated microbial communities](https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-015-0121-1)
 
+# Salmon
+
+Download [Salmon](https://github.com/COMBINE-lab/salmon/releases)
+
+Download [human RNA protein coding transcriptome](ftp://ftp.ensembl.org/pub/release-67/fasta/homo_sapiens/cdna/Homo_sapiens.GRCh37.67.cdna.all.fa.gz)
+
 TODO
