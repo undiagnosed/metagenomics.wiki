@@ -20,4 +20,6 @@ Run salmon (using 4 threads in this example):
 
     salmon quant -i GRCh37_transcriptome_index -l A -1 R1_trimmed_paired.fastq.gz -2 R2_trimmed_paired.fastq.gz -p 4 -o salmon_out
 
+[Importing into R](https://bioconductor.org/packages/release/bioc/vignettes/tximport/inst/doc/tximport.html)
+
 TODO
