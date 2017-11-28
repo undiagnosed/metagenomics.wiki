@@ -22,4 +22,6 @@ Run salmon (using 4 threads in this example):
 
 [Importing into R](https://bioconductor.org/packages/release/bioc/vignettes/tximport/inst/doc/tximport.html)
 
-TODO
+# Comparing to gene expression to healthy individuals
+
+There have been studies such as [The Genotype-Tissue Expression (GTEx) pilot analysis](http://europepmc.org/abstract/MED/25954001) that have determined ranges of values for transcript expression for various body tissues and fluids.
