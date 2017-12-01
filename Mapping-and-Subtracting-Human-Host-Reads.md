@@ -31,7 +31,7 @@ Now, reads will be mapped first to the GRCh37 reference and then to the rRNA ref
 
 On a Intel Core i7-3770 CPU @ 3.40GHz × 8 desktop, this takes about 45 minutes. Next, map the reads with the following command (where -t is the number of threads to use):
 
-    bwa mem -t 4 genome.fa R1_trimmed_paired.fastq.gz R2_trimmed_paired.fastq.gz > aln-pe.sam
+    bwa mem -t 8 genome.fa R1_trimmed_paired.fastq.gz R2_trimmed_paired.fastq.gz > aln-pe.sam
 
 On a Intel Core i7-3770 CPU @ 3.40GHz × 8 desktop, this takes about 30 minutes using 22982191 2x75bp reads.
 
