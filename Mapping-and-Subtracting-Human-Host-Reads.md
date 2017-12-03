@@ -95,3 +95,15 @@ Now, the reads are pulled into forward and reverse read fastq files:
     bedtools bamtofastq -i aln-pe-unmapped-sorted.bam -fq host_subtracted_1.fastq -fq2 host_subtracted_2.fastq
 
 From here the reads can be analyzed with whatever tools you would like to use.
+
+# Visualizing Mapped Read Coverage
+
+After mapping reads to a reference genome and creating a bam file as described above, sort the reads.
+
+    samtools sort aln-pe.bam > aln-pe-sorted.bam
+
+Next, generate a tab separated text file with per base coverage information with the following command:
+
+    samtools depth -a aln-pe-sorted.bam > coverage.txt
+
+The text file can then be used to generate coverage plots with tools like R.
