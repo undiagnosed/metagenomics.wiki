@@ -27,3 +27,5 @@ Run salmon (using 4 threads in this example):
 There have been studies such as [The Genotype-Tissue Expression (GTEx) pilot analysis](http://europepmc.org/abstract/MED/25954001) that have determined ranges of values for transcript expression for various body tissues and fluids.
 
 [recount2](http://sci-hub.bz/10.1038/nbt.3838)
+
+Need to process RNA-Seq data with [Rail-RNA](http://rail.bio/) to match recount2 processing.
