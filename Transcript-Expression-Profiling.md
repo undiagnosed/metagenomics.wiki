@@ -24,8 +24,4 @@ Run salmon (using 4 threads in this example):
 
 # Comparing gene expression to healthy individuals
 
-There have been studies such as [The Genotype-Tissue Expression (GTEx) pilot analysis](http://europepmc.org/abstract/MED/25954001) that have determined ranges of values for transcript expression for various body tissues and fluids.
-
-[recount2](http://sci-hub.bz/10.1038/nbt.3838)
-
-Need to process RNA-Seq data with [Rail-RNA](http://rail.bio/) to match recount2 processing.
+There have been studies such as [The Genotype-Tissue Expression (GTEx) pilot analysis](http://europepmc.org/abstract/MED/25954001) that have determined ranges of values for gene expression in various body tissues and fluids. We can use this data as control data to check for differences in gene expression as biomarkers. [Recount2](http://sci-hub.bz/10.1038/nbt.3838) will be used to keep a consistent processing pipeline. The RNA-Seq data must be processed with [Rail-RNA](http://rail.bio/) to match recount2 processing. Follow the procedure at [recount-contributions](https://github.com/leekgroup/recount-contributions/blob/master/README.md) to generate the files necessary for differential expression analysis with recount2 in R.
